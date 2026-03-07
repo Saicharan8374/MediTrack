@@ -1,0 +1,5 @@
+id,name,age,email,phone,bloodGroup,medicalHistory,hasInsurance,insuranceId
+P1000,Ravi Kumar,35,ravi@email.com,9876543210,O+,Hypertension,true,INS-001
+P1001,Priya Reddy,28,priya@email.com,9123456789,B+,None,false,N/A
+P1002,Suresh Babu,55,suresh@email.com,9988776655,AB+,Diabetes,true,INS-002
+P1003,Anjali Singh,22,anjali@email.com,9001122334,A-,None,false,N/A

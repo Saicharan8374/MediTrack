@@ -1,0 +1,5 @@
+id,name,age,email,phone,specialization,licenseNumber,available
+D2000,Dr. Anil Sharma,45,anil@clinic.com,9111222333,CARDIOLOGIST,LIC-C001,true
+D2001,Dr. Meena Rao,40,meena@clinic.com,9222333444,DERMATOLOGIST,LIC-D001,true
+D2002,Dr. Rajan Nair,50,rajan@clinic.com,9333444555,GENERAL_PHYSICIAN,LIC-G001,true
+D2003,Dr. Sunita Joshi,38,sunita@clinic.com,9444555666,NEUROLOGIST,LIC-N001,true
